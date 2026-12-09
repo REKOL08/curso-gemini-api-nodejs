@@ -16,6 +16,13 @@ Todo está listo en `src/`; solo falta que **tú** crees la clave (la clave es t
    `npm run configurar` guarda la clave en `src/.env`, que git ignora. Alternativa manual: `cp .env.example .env` y pega la clave después de `GEMINI_API_KEY=`.
 5. Si ves «Clave válida» y una lista de modelos, la clave funciona. Después usa **Get code** en AI Studio para pasar tu prompt a un script (actividad 04) y guárdalo en `src/`.
 
+## Opción sin instalar nada: guardar la clave como secreto de GitHub
+Un secreto de GitHub es el único sitio seguro del repo para la clave (el repo es público: **nunca** pegues la clave en un archivo ni en un issue).
+1. Ve a <https://github.com/REKOL08/curso-gemini-api-nodejs/settings/secrets/actions/new>.
+2. Nombre: `GEMINI_API_KEY`. Valor: tu clave. Pulsa **Add secret**.
+3. En la pestaña **Actions**, ejecuta **Probar clave de API** (*Run workflow*). Si termina en verde, la clave funciona.
+Los secretos no se pueden volver a leer en GitHub; solo reemplazar o borrar.
+
 ## Seguridad
 - `.env` está en `.gitignore`: nunca se sube. Revisa con `git status` antes de cada commit que no aparezca.
 - Si una clave se filtra por error: bórrala en la misma página de claves y crea otra.

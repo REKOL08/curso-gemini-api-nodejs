@@ -1,0 +1,23 @@
+name: Probar clave de API
+
+# Se ejecuta SOLO a mano (Actions -> Probar clave de API -> Run workflow).
+# Usa el secreto del repo GEMINI_API_KEY; GitHub lo oculta en los registros.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Probar la clave
+        working-directory: src
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node probar-clave.mjs

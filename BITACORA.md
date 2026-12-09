@@ -10,3 +10,4 @@ Registro cronológico (lo más reciente al final).
 - 2026-12-09 · 01 (video) y 06 (cuestionario) siguen pendientes: los hace la persona.
 - 2026-12-09 · Preparado para crear la clave de API: src/.env.example, src/package.json, src/probar-clave.mjs y notas/guia-clave-api.md. La clave la crea la persona; no se creó ni se usó ninguna.
 - 2026-12-09 · Agregado src/configurar-clave.mjs (npm run configurar): guarda la clave en src/.env sin mostrarla. Probado solo con una clave falsa y entrada por tubería; el modo interactivo no se pudo probar.
+- 2026-12-09 · Agregado workflow manual probar-clave.yml que usa el secreto de repo GEMINI_API_KEY (la persona lo crea en Settings > Secrets). No se creó ni usó ninguna clave.
