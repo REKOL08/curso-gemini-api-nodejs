@@ -3,3 +3,8 @@
 Registro cronológico (lo más reciente al final).
 
 - 2026-12-09 · Preparación: repositorio creado, estructura de carpetas, `progress.json` con 6 actividades y script de actualización. Ninguna actividad iniciada todavía.
+- 2026-12-09 · [02-guia-inicio-rapido] completado — Leída y ejercicio práctico hecho en AI Studio (rol Tim, 2 párrafos)
+- 2026-12-09 · [03-codelab-peticiones] en_curso — Codelab leído; práctica pendiente (verificar si los tipos de prompt siguen existiendo)
+- 2026-12-09 · [04-codelab-scripts-node] en_curso — Codelab leído; falta la clave de API que debe crear la persona
+- 2026-12-09 · [05-ejemplos-peticiones] en_curso — Lectura parcial (~15 %) de la guía de diseño de prompts
+- 2026-12-09 · 01 (video) y 06 (cuestionario) siguen pendientes: los hace la persona.

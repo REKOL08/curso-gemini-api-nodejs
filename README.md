@@ -10,15 +10,15 @@ Ruta de 5 actividades y 1 cuestionario: prototipar peticiones de texto en Google
 ## Progreso
 
 <!-- PROGRESO:INICIO -->
-**Avance: 0%** · estado: `no_iniciado` · actualizado: 2026-12-09
+**Avance: 17%** · estado: `en_curso` · actualizado: 2026-12-09
 
 | # | Actividad | Tipo | Req. | Estado | Fecha | Evidencia |
 |---|---|---|---|---|---|---|
 | 1 | Descripción general: Primeros pasos con la API de Gemini | video | sí | ⬜ pendiente |  |  |
-| 2 | Guía de inicio rápido de Google AI Studio | artículo | sí | ⬜ pendiente |  |  |
-| 3 | Crear peticiones de texto con Google AI Studio y la API de Gemini | codelab | sí | ⬜ pendiente |  |  |
-| 4 | Escribir secuencias de comandos con la API de Gemini | codelab | no | ⬜ pendiente |  |  |
-| 5 | Ejemplos de peticiones de la API de Gemini | artículo | no | ⬜ pendiente |  |  |
+| 2 | Guía de inicio rápido de Google AI Studio | artículo | sí | ✅ completado | 2026-12-09 | notas/02-guia-inicio-rapido.md |
+| 3 | Crear peticiones de texto con Google AI Studio y la API de Gemini | codelab | sí | 🟡 en_curso | 2026-12-09 | notas/03-codelab-peticiones.md |
+| 4 | Escribir secuencias de comandos con la API de Gemini | codelab | no | 🟡 en_curso | 2026-12-09 | notas/04-codelab-scripts-node.md |
+| 5 | Ejemplos de peticiones de la API de Gemini | artículo | no | 🟡 en_curso | 2026-12-09 | notas/05-ejemplos-peticiones.md |
 | 6 | Cuestionario (insignia de primeros pasos con la API de Gemini) | cuestionario | sí | ⬜ pendiente |  |  |
 <!-- PROGRESO:FIN -->
 
