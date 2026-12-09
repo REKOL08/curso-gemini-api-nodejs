@@ -1,0 +1,65 @@
+{
+  "curso": "gemini-api-nodejs",
+  "titulo": "Primeros pasos con Google AI Studio y la API de Gemini con Node.js",
+  "repo": "REKOL08/curso-gemini-api-nodejs",
+  "url": "https://me.developers.google.com/learning/pathways/developers/learn/pathways/solution-ai-gemini-101",
+  "estado": "no_iniciado",
+  "porcentaje": 0,
+  "actualizado": "2026-12-09",
+  "actividades": [
+    {
+      "id": "01-video-general",
+      "titulo": "Descripción general: Primeros pasos con la API de Gemini",
+      "tipo": "video",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "02-guia-inicio-rapido",
+      "titulo": "Guía de inicio rápido de Google AI Studio",
+      "tipo": "artículo",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "03-codelab-peticiones",
+      "titulo": "Crear peticiones de texto con Google AI Studio y la API de Gemini",
+      "tipo": "codelab",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "04-codelab-scripts-node",
+      "titulo": "Escribir secuencias de comandos con la API de Gemini",
+      "tipo": "codelab",
+      "obligatoria": false,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "05-ejemplos-peticiones",
+      "titulo": "Ejemplos de peticiones de la API de Gemini",
+      "tipo": "artículo",
+      "obligatoria": false,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "06-cuestionario-insignia",
+      "titulo": "Cuestionario (insignia de primeros pasos con la API de Gemini)",
+      "tipo": "cuestionario",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    }
+  ]
+}
