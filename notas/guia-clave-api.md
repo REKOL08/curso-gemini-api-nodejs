@@ -6,14 +6,14 @@ Todo está listo en `src/`; solo falta que **tú** crees la clave (la clave es t
 1. Abre <https://aistudio.google.com/apikey> con tu cuenta de Google.
 2. Pulsa **Crear clave de API** y elige un proyecto (o crea uno nuevo, p. ej. `curso-gemini`). Conviene una clave **dedicada al curso**, así puedes borrarla sin afectar otros proyectos.
 3. Copia la clave. No la pegues en chats, issues, capturas ni en el código.
-4. En tu computador:
+4. En tu computador (Node.js 20.6 o superior):
    ```bash
    git clone https://github.com/REKOL08/curso-gemini-api-nodejs
    cd curso-gemini-api-nodejs/src
-   cp .env.example .env      # pega tu clave en GEMINI_API_KEY=
+   npm run configurar        # pega la clave (no se ve en pantalla) y Enter
    npm run probar-clave
    ```
-   Necesitas Node.js 20.6 o superior (`node --version`).
+   `npm run configurar` guarda la clave en `src/.env`, que git ignora. Alternativa manual: `cp .env.example .env` y pega la clave después de `GEMINI_API_KEY=`.
 5. Si ves «Clave válida» y una lista de modelos, la clave funciona. Después usa **Get code** en AI Studio para pasar tu prompt a un script (actividad 04) y guárdalo en `src/`.
 
 ## Seguridad

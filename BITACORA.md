@@ -9,3 +9,4 @@ Registro cronológico (lo más reciente al final).
 - 2026-12-09 · [05-ejemplos-peticiones] en_curso — Lectura parcial (~15 %) de la guía de diseño de prompts
 - 2026-12-09 · 01 (video) y 06 (cuestionario) siguen pendientes: los hace la persona.
 - 2026-12-09 · Preparado para crear la clave de API: src/.env.example, src/package.json, src/probar-clave.mjs y notas/guia-clave-api.md. La clave la crea la persona; no se creó ni se usó ninguna.
+- 2026-12-09 · Agregado src/configurar-clave.mjs (npm run configurar): guarda la clave en src/.env sin mostrarla. Probado solo con una clave falsa y entrada por tubería; el modo interactivo no se pudo probar.

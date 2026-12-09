@@ -5,6 +5,7 @@
   "type": "module",
   "description": "Scripts del curso Gemini API con Node.js",
   "scripts": {
+    "configurar": "node configurar-clave.mjs",
     "probar-clave": "node --env-file=.env probar-clave.mjs"
   },
   "engines": {
