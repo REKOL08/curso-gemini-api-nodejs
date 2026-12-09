@@ -1,0 +1,13 @@
+{
+  "name": "curso-gemini-api-nodejs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Scripts del curso Gemini API con Node.js",
+  "scripts": {
+    "probar-clave": "node --env-file=.env probar-clave.mjs"
+  },
+  "engines": {
+    "node": ">=20.6"
+  }
+}
