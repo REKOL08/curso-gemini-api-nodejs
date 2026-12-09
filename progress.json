@@ -4,7 +4,7 @@
   "repo": "REKOL08/curso-gemini-api-nodejs",
   "url": "https://me.developers.google.com/learning/pathways/developers/learn/pathways/solution-ai-gemini-101",
   "estado": "en_curso",
-  "porcentaje": 17,
+  "porcentaje": 33,
   "actualizado": "2026-12-09",
   "actividades": [
     {
@@ -39,7 +39,7 @@
       "titulo": "Escribir secuencias de comandos con la API de Gemini",
       "tipo": "codelab",
       "obligatoria": false,
-      "estado": "en_curso",
+      "estado": "completado",
       "fecha": "2026-12-09",
       "evidencia": "notas/04-codelab-scripts-node.md"
     },
